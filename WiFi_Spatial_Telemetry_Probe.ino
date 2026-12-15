@@ -20,8 +20,8 @@
 #include <Adafruit_SSD1306.h>
 
 // ====== EDIT THESE TWO LINES ======
-const char* WIFI_SSID = "DANIYAL_05";
-const char* WIFI_PASS = "tet@060#";
+const char* WIFI_SSID = "YOUR_WIFI_NAME";
+const char* WIFI_PASS = "YOUR_WIFI_PASSWORD";
 // ==================================
 
 // ---- hardware ----
