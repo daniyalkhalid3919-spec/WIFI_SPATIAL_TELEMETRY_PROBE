@@ -97,7 +97,7 @@ The Wire, WiFi, WebServer, ESPmDNS, and Preferences interfaces are provided by t
 Download this repository to your computer or clone it using Git:
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+https://github.com/daniyalkhalid3919-spec/WIFI_SPATIAL_TELEMETRY_PROBE.git
 ```
 
 ### 2. Install Required Libraries
