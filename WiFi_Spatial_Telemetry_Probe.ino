@@ -3,7 +3,7 @@
   ESP32 + MPU6050 + BMP180 + SSD1306 OLED + HC-SR04 ultrasonic
 
   Everything is operator controlled: nothing is switched or skipped automatically.
-  - Room size (grid) is typed on the web page; every cell is measured at 1.00 m and 1.50 m.
+  - Room size (grid) is typed on the web page ; every cell is measured at 1.00 m and 1.50 m.
   - Height comes from the ultrasonic sensor (BMP180 temperature corrects the speed of sound).
   - BOOT button: 1 click = switch height level, 2 clicks = next cell, hold 1.5 s = start / stop measurement.
   - Serial Monitor prints only the IP address. Open that IP in a browser on the same Wi-Fi.
